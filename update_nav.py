@@ -1364,14 +1364,9 @@ def render_index(
     }}
 
 
-    /* Compact layout for mobile screenshots */
-    main {{ padding: 12px 10px 24px; }}
-    .header {{ padding: 15px 15px; border-radius: 15px; }}
-    h1 {{ margin-bottom: 4px; font-size: 22px; }}
-    .page-nav {{ gap: 8px; margin-top: 9px; }}
-    .page-nav a {{ padding: 9px; }}
+    /* 手机长图压缩 */
     .product-list {{ gap: 7px; margin-top: 9px; }}
-    .card {{ position: relative; overflow: hidden; padding: 10px 11px 22px; border-radius: 14px; }}
+    .card {{ padding: 10px 11px 22px; border-radius: 14px; }}
     .product-name {{ margin-bottom: 2px; font-size: 16px; }}
     .product-code {{ font-size: 11px; }}
     .metrics {{ gap: 6px; margin-top: 8px; }}
@@ -1379,52 +1374,122 @@ def render_index(
     .label {{ margin-bottom: 2px; font-size: 11px; }}
     .value {{ font-size: 18px; line-height: 1.18; }}
     .asset-change-value {{ font-size: 15px; line-height: 1.18; }}
-    .nav-date {{ margin-top: 7px; font-size: 11px; line-height: 1.35; }}
-    .notice {{ margin-top: 10px; font-size: 11px; line-height: 1.5; }}
-    .card::after {{
-      content: "哪吒攒钱整理";
-      position: absolute;
-      right: 10px;
-      bottom: 5px;
-      color: rgba(91, 112, 142, 0.48);
-      font-size: 10px;
-      pointer-events: none;
-    }}
-    #page-watermark {{
+    .nav-date {{ margin-top: 7px; font-size: 11px; }}
+    .capture-copy {{ background-image: none !important; }}
+
+
+    /* 页面可见的重复文字水印，不使用 SVG，避免手机 Canvas 安全限制 */
+    .page-watermark {{
       position: fixed;
-      inset: 0;
+      inset: -80px;
       z-index: 9999;
+      display: grid;
+      grid-template-columns: repeat(4, minmax(180px, 1fr));
+      grid-auto-rows: 130px;
       pointer-events: none;
       user-select: none;
-      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='230' height='145'%3E%3Ctext x='18' y='78' fill='%235b708e' fill-opacity='0.075' font-size='18' font-family='Arial,sans-serif' font-weight='600' transform='rotate(-22 115 72)'%3E%E5%93%AA%E5%90%92%E6%94%92%E9%92%B1%20%C2%B7%20%E4%BB%85%E4%BE%9B%E7%A0%94%E7%A9%B6%3C/text%3E%3C/svg%3E");
-      background-repeat: repeat;
+      overflow: hidden;
+      transform: rotate(-18deg) scale(1.12);
+      transform-origin: center;
     }}
-    .capture-copy {{
-      background-color: #f5f7fb;
-      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='230' height='145'%3E%3Ctext x='18' y='78' fill='%235b708e' fill-opacity='0.075' font-size='18' font-family='Arial,sans-serif' font-weight='600' transform='rotate(-22 115 72)'%3E%E5%93%AA%E5%90%92%E6%94%92%E9%92%B1%20%C2%B7%20%E4%BB%85%E4%BE%9B%E7%A0%94%E7%A9%B6%3C/text%3E%3C/svg%3E");
-      background-repeat: repeat;
-    }}
-    .site-footer {{
-      max-width: 680px;
-      margin: 0 auto 24px;
-      padding: 14px;
-      color: #7a8491;
-      font-size: 11px;
-      line-height: 1.6;
-      text-align: center;
+    .page-watermark span {{
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: rgba(91, 112, 142, 0.095);
+      font-size: 16px;
+      font-weight: 600;
+      white-space: nowrap;
     }}
     @media (max-width: 480px) {{
-      main {{ padding: 9px 8px 18px; }}
-      .header {{ padding: 13px; }}
-      .product-list {{ gap: 6px; }}
-      .card {{ padding: 9px 9px 21px; }}
-      .metrics {{ gap: 5px; }}
-      .metric {{ min-height: 52px; padding: 6px 7px; }}
+      .page-watermark {{
+        grid-template-columns: repeat(3, minmax(145px, 1fr));
+        grid-auto-rows: 115px;
+      }}
+      .page-watermark span {{ font-size: 14px; }}
     }}
   </style>
+
+  <script
+    src="https://cdn.jsdelivr.net/npm/html2canvas@1.4.1/dist/html2canvas.min.js">
+  </script>
 </head>
 
 <body>
+  <div class="page-watermark" aria-hidden="true">
+    <span>哪吒攒钱 · 仅供研究</span>
+    <span>哪吒攒钱 · 仅供研究</span>
+    <span>哪吒攒钱 · 仅供研究</span>
+    <span>哪吒攒钱 · 仅供研究</span>
+    <span>哪吒攒钱 · 仅供研究</span>
+    <span>哪吒攒钱 · 仅供研究</span>
+    <span>哪吒攒钱 · 仅供研究</span>
+    <span>哪吒攒钱 · 仅供研究</span>
+    <span>哪吒攒钱 · 仅供研究</span>
+    <span>哪吒攒钱 · 仅供研究</span>
+    <span>哪吒攒钱 · 仅供研究</span>
+    <span>哪吒攒钱 · 仅供研究</span>
+    <span>哪吒攒钱 · 仅供研究</span>
+    <span>哪吒攒钱 · 仅供研究</span>
+    <span>哪吒攒钱 · 仅供研究</span>
+    <span>哪吒攒钱 · 仅供研究</span>
+    <span>哪吒攒钱 · 仅供研究</span>
+    <span>哪吒攒钱 · 仅供研究</span>
+    <span>哪吒攒钱 · 仅供研究</span>
+    <span>哪吒攒钱 · 仅供研究</span>
+    <span>哪吒攒钱 · 仅供研究</span>
+    <span>哪吒攒钱 · 仅供研究</span>
+    <span>哪吒攒钱 · 仅供研究</span>
+    <span>哪吒攒钱 · 仅供研究</span>
+    <span>哪吒攒钱 · 仅供研究</span>
+    <span>哪吒攒钱 · 仅供研究</span>
+    <span>哪吒攒钱 · 仅供研究</span>
+    <span>哪吒攒钱 · 仅供研究</span>
+    <span>哪吒攒钱 · 仅供研究</span>
+    <span>哪吒攒钱 · 仅供研究</span>
+    <span>哪吒攒钱 · 仅供研究</span>
+    <span>哪吒攒钱 · 仅供研究</span>
+    <span>哪吒攒钱 · 仅供研究</span>
+    <span>哪吒攒钱 · 仅供研究</span>
+    <span>哪吒攒钱 · 仅供研究</span>
+    <span>哪吒攒钱 · 仅供研究</span>
+    <span>哪吒攒钱 · 仅供研究</span>
+    <span>哪吒攒钱 · 仅供研究</span>
+    <span>哪吒攒钱 · 仅供研究</span>
+    <span>哪吒攒钱 · 仅供研究</span>
+    <span>哪吒攒钱 · 仅供研究</span>
+    <span>哪吒攒钱 · 仅供研究</span>
+    <span>哪吒攒钱 · 仅供研究</span>
+    <span>哪吒攒钱 · 仅供研究</span>
+    <span>哪吒攒钱 · 仅供研究</span>
+    <span>哪吒攒钱 · 仅供研究</span>
+    <span>哪吒攒钱 · 仅供研究</span>
+    <span>哪吒攒钱 · 仅供研究</span>
+    <span>哪吒攒钱 · 仅供研究</span>
+    <span>哪吒攒钱 · 仅供研究</span>
+    <span>哪吒攒钱 · 仅供研究</span>
+    <span>哪吒攒钱 · 仅供研究</span>
+    <span>哪吒攒钱 · 仅供研究</span>
+    <span>哪吒攒钱 · 仅供研究</span>
+    <span>哪吒攒钱 · 仅供研究</span>
+    <span>哪吒攒钱 · 仅供研究</span>
+    <span>哪吒攒钱 · 仅供研究</span>
+    <span>哪吒攒钱 · 仅供研究</span>
+    <span>哪吒攒钱 · 仅供研究</span>
+    <span>哪吒攒钱 · 仅供研究</span>
+    <span>哪吒攒钱 · 仅供研究</span>
+    <span>哪吒攒钱 · 仅供研究</span>
+    <span>哪吒攒钱 · 仅供研究</span>
+    <span>哪吒攒钱 · 仅供研究</span>
+    <span>哪吒攒钱 · 仅供研究</span>
+    <span>哪吒攒钱 · 仅供研究</span>
+    <span>哪吒攒钱 · 仅供研究</span>
+    <span>哪吒攒钱 · 仅供研究</span>
+    <span>哪吒攒钱 · 仅供研究</span>
+    <span>哪吒攒钱 · 仅供研究</span>
+    <span>哪吒攒钱 · 仅供研究</span>
+    <span>哪吒攒钱 · 仅供研究</span>
+  </div>
 
   <main id="capture-area">
 
@@ -1473,13 +1538,15 @@ def render_index(
 
     <button
       type="button"
-      id="make-chengxiang-image">
+      id="make-chengxiang-image"
+      onclick="makeGroupImage('chengxiang')">
       生成诚享系列图片
     </button>
 
     <button
       type="button"
-      id="make-other-image">
+      id="make-other-image"
+      onclick="makeGroupImage('other')">
       生成其他品类图片
     </button>
 
@@ -1490,200 +1557,184 @@ def render_index(
     class="image-result">
   </div>
 
-  <footer class="site-footer">
-    © 2026 哪吒攒钱。数据整理与页面设计请勿未经授权转载。<br>
-    页面信息仅供个人研究，不构成投资建议，以产品管理人正式披露为准。
-  </footer>
-
   <script>
-    var html2canvasPromise = null;
-
-    function showImageMessage(message) {{
-      var result = document.getElementById("image-result");
-      if (!result) return;
-      result.classList.add("show");
-      result.innerHTML = '<div class="save-tip">' + message + '</div>';
-      result.scrollIntoView({{ behavior: "smooth", block: "start" }});
-    }}
-
-    function loadScript(url) {{
-      return new Promise(function(resolve, reject) {{
-        var script = document.createElement("script");
-        script.src = url;
-        script.async = true;
-        script.onload = function() {{ resolve(); }};
-        script.onerror = function() {{ reject(new Error("脚本加载失败：" + url)); }};
-        document.head.appendChild(script);
-      }});
-    }}
-
-    async function ensureHtml2Canvas() {{
-      if (typeof window.html2canvas === "function") return window.html2canvas;
-      if (html2canvasPromise) return html2canvasPromise;
-
-      var urls = [
-        "https://cdn.jsdelivr.net/npm/html2canvas@1.4.1/dist/html2canvas.min.js",
-        "https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js",
-        "https://unpkg.com/html2canvas@1.4.1/dist/html2canvas.min.js"
-      ];
-
-      html2canvasPromise = (async function() {{
-        for (var i = 0; i < urls.length; i += 1) {{
-          try {{
-            await loadScript(urls[i]);
-            if (typeof window.html2canvas === "function") return window.html2canvas;
-          }} catch (error) {{
-            console.warn(error);
-          }}
-        }}
-        throw new Error("长图组件加载失败，请检查手机网络后重试");
-      }})();
-
-      try {{
-        return await html2canvasPromise;
-      }} catch (error) {{
-        html2canvasPromise = null;
-        throw error;
-      }}
-    }}
-
-    function nextPaint() {{
-      return new Promise(function(resolve) {{
-        requestAnimationFrame(function() {{
-          requestAnimationFrame(resolve);
-        }});
-      }});
-    }}
-
-    function getSafeScale(element) {{
-      var mobile = /Android|iPhone|iPad|iPod|MicroMessenger/i.test(navigator.userAgent);
-      var width = Math.max(element.scrollWidth, element.offsetWidth, 1);
-      var height = Math.max(element.scrollHeight, element.offsetHeight, 1);
-      var maxPixels = mobile ? 7000000 : 18000000;
-      var maxSide = mobile ? 9000 : 15000;
-      var preferred = mobile ? 1 : 2;
-      var byPixels = Math.sqrt(maxPixels / (width * height));
-      var bySide = Math.min(maxSide / width, maxSide / height);
-      return Math.max(0.65, Math.min(preferred, byPixels, bySide));
-    }}
 
     async function makeGroupImage(groupName) {{
-      var buttonId = groupName === "chengxiang"
-        ? "make-chengxiang-image"
-        : "make-other-image";
-      var groupTitle = groupName === "chengxiang" ? "诚享系列" : "其他品类";
-      var button = document.getElementById(buttonId);
-      var result = document.getElementById("image-result");
-      var captureCopy = null;
 
-      if (!button || !result) {{
-        alert("页面组件未加载完整，请刷新后重试。");
+      const buttonId =
+        groupName === "chengxiang"
+          ? "make-chengxiang-image"
+          : "make-other-image";
+
+      const groupTitle =
+        groupName === "chengxiang"
+          ? "诚享系列"
+          : "其他品类";
+
+      const button =
+        document.getElementById(buttonId);
+
+      const result =
+        document.getElementById("image-result");
+
+      if (typeof html2canvas !== "function") {{
+        result.classList.add("show");
+        result.innerHTML =
+          '<div class="save-tip">'
+          + '长图组件加载失败，请刷新后重试。'
+          + '</div>';
         return;
       }}
 
+      const source =
+        document.getElementById("capture-area");
+
+      const captureCopy = source.cloneNode(true);
+      captureCopy.removeAttribute("id");
+      captureCopy.classList.add("capture-copy");
+      const clonedWatermark = captureCopy.querySelector(".page-watermark");
+      if (clonedWatermark) clonedWatermark.remove();
+
+      const cards =
+        captureCopy.querySelectorAll(
+          ".card[data-image-group]"
+        );
+
+      let keptCount = 0;
+
+      cards.forEach((card) => {{
+        if (
+          card.dataset.imageGroup
+          !== groupName
+        ) {{
+          card.remove();
+        }} else {{
+          keptCount += 1;
+        }}
+      }});
+
+      if (keptCount === 0) {{
+        result.classList.add("show");
+        result.innerHTML =
+          '<div class="save-tip">'
+          + groupTitle
+          + '暂无可生成的产品。'
+          + '</div>';
+        return;
+      }}
+
+      const updateTime =
+        captureCopy.querySelector(
+          ".update-time"
+        );
+
+      if (updateTime) {{
+        updateTime.innerHTML =
+          groupTitle
+          + ' ｜ 数据日期：{overall_date}';
+      }}
+
+      const pageNav =
+        captureCopy.querySelector(
+          ".page-nav"
+        );
+
+      if (pageNav) {{
+        pageNav.remove();
+      }}
+
+      document.body.appendChild(captureCopy);
+
       button.disabled = true;
-      button.textContent = "正在准备…";
-      showImageMessage(groupTitle + "图片正在准备，请稍候…");
+      button.textContent = "正在生成…";
+      result.classList.remove("show");
+      result.innerHTML = "";
 
       try {{
-        var renderer = await ensureHtml2Canvas();
-        button.textContent = "正在整理页面…";
+        const canvas = await html2canvas(
+          captureCopy,
+          {{
+            backgroundColor: "#f5f7fb",
+            scale: /Android|iPhone|iPad|iPod|MicroMessenger/i.test(navigator.userAgent) ? 1 : 2,
+            useCORS: true,
+            allowTaint: false,
+            logging: false,
+            scrollX: 0,
+            scrollY: 0
+          }}
+        );
 
-        var source = document.getElementById("capture-area");
-        if (!source) throw new Error("未找到页面内容区域");
+        const image =
+          document.createElement("img");
 
-        captureCopy = source.cloneNode(true);
-        captureCopy.removeAttribute("id");
-        captureCopy.classList.add("capture-copy");
-
-        var pageNav = captureCopy.querySelector(".page-nav");
-        if (pageNav) pageNav.remove();
-        var notice = captureCopy.querySelector(".notice");
-        if (notice) notice.remove();
-
-        var cards = captureCopy.querySelectorAll(".card[data-image-group]");
-        var keptCount = 0;
-        for (var i = cards.length - 1; i >= 0; i -= 1) {{
-          if (cards[i].getAttribute("data-image-group") !== groupName) {{
-            cards[i].remove();
-          }} else {{
-            keptCount += 1;
+        // iPhone Safari / 微信会把部分 SVG 背景判定为不安全。
+        // 水印直接画到 Canvas 上，再使用 Blob 输出，避免 toDataURL 的 SecurityError。
+        const ctx = canvas.getContext("2d");
+        ctx.save();
+        ctx.fillStyle = "rgba(91,112,142,0.10)";
+        ctx.font = "600 20px Arial, sans-serif";
+        ctx.textAlign = "center";
+        ctx.textBaseline = "middle";
+        const gapX = 230;
+        const gapY = 145;
+        for (let y = -gapY; y < canvas.height + gapY; y += gapY) {{
+          for (let x = -gapX; x < canvas.width + gapX; x += gapX) {{
+            ctx.save();
+            ctx.translate(x, y);
+            ctx.rotate(-22 * Math.PI / 180);
+            ctx.fillText("哪吒攒钱 · 仅供研究", 0, 0);
+            ctx.restore();
           }}
         }}
-        if (keptCount === 0) throw new Error(groupTitle + "暂无可生成的产品");
+        ctx.restore();
 
-        var updateTime = captureCopy.querySelector(".update-time");
-        if (updateTime) updateTime.textContent = groupTitle + " ｜ 数据日期：{overall_date}";
-
-        document.body.appendChild(captureCopy);
-        await nextPaint();
-        if (document.fonts && document.fonts.ready) {{
-          try {{ await document.fonts.ready; }} catch (fontError) {{ console.warn(fontError); }}
-        }}
-
-        var scale = getSafeScale(captureCopy);
-        button.textContent = "正在生成图片…";
-        showImageMessage(groupTitle + "图片正在生成，手机端可能需要10至30秒…");
-
-        var canvas = await renderer(captureCopy, {{
-          backgroundColor: "#f5f7fb",
-          scale: scale,
-          useCORS: true,
-          allowTaint: false,
-          logging: false,
-          scrollX: 0,
-          scrollY: 0,
-          windowWidth: captureCopy.scrollWidth,
-          windowHeight: captureCopy.scrollHeight
+        const blob = await new Promise((resolve, reject) => {{
+          canvas.toBlob(
+            (value) => value ? resolve(value) : reject(new Error("图片导出失败")),
+            "image/jpeg",
+            0.92
+          );
         }});
+        image.src = URL.createObjectURL(blob);
+        image.alt =
+          "哪吒攒钱" + groupTitle + "净值图片";
 
-        var image = document.createElement("img");
-        image.src = canvas.toDataURL("image/jpeg", 0.92);
-        image.alt = "哪吒攒钱" + groupTitle + "净值图片";
+        const tip =
+          document.createElement("div");
 
-        var tip = document.createElement("div");
         tip.className = "save-tip";
-        tip.textContent = groupTitle + "图片已生成，长按下方图片保存";
+        tip.textContent =
+          groupTitle
+          + "图片已生成，长按下方图片保存";
 
-        result.innerHTML = "";
         result.appendChild(tip);
         result.appendChild(image);
         result.classList.add("show");
-        result.scrollIntoView({{ behavior: "smooth", block: "start" }});
+
+        result.scrollIntoView(
+          {{
+            behavior: "smooth",
+            block: "start"
+          }}
+        );
+
       }} catch (error) {{
-        console.error(error);
-        showImageMessage(groupTitle + "图片生成失败：" + (error && error.message ? error.message : "请刷新后重试"));
+        result.classList.add("show");
+        result.innerHTML =
+          '<div class="save-tip">'
+          + groupTitle
+          + '图片生成失败：' + (error && error.message ? error.message : '请刷新后重试。')
+          + '</div>';
       }} finally {{
-        if (captureCopy && captureCopy.parentNode) captureCopy.parentNode.removeChild(captureCopy);
+        captureCopy.remove();
         button.disabled = false;
-        button.textContent = groupName === "chengxiang"
-          ? "重新生成诚享系列图片"
-          : "重新生成其他品类图片";
+        button.textContent =
+          groupName === "chengxiang"
+            ? "重新生成诚享系列图片"
+            : "重新生成其他品类图片";
       }}
     }}
 
-    function bindImageButtons() {{
-      var chengxiangButton = document.getElementById("make-chengxiang-image");
-      var otherButton = document.getElementById("make-other-image");
-      if (chengxiangButton) {{
-        chengxiangButton.addEventListener("click", function(event) {{
-          event.preventDefault();
-          makeGroupImage("chengxiang");
-        }});
-      }}
-      if (otherButton) {{
-        otherButton.addEventListener("click", function(event) {{
-          event.preventDefault();
-          makeGroupImage("other");
-        }});
-      }}
-    }}
-
-    if (document.readyState === "loading") {{
-      document.addEventListener("DOMContentLoaded", bindImageButtons);
-    }} else {{
-      bindImageButtons();
-    }}
   </script>
 
 </body>
