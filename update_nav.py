@@ -1408,6 +1408,32 @@ def render_index(
       }}
       .page-watermark span {{ font-size: 14px; }}
     }}
+
+
+    /* 生成图片专用水印：纯文字 DOM，不使用 SVG，手机端可安全截图 */
+    .capture-copy {{ position: fixed !important; overflow: hidden !important; }}
+    .capture-watermark-layer {{
+      position: absolute;
+      inset: 0;
+      z-index: 20;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      grid-auto-rows: 150px;
+      pointer-events: none;
+      user-select: none;
+      overflow: hidden;
+    }}
+    .capture-watermark-layer span {{
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: rgba(57, 78, 110, 0.18);
+      font-family: "PingFang SC", "Microsoft YaHei", Arial, sans-serif;
+      font-size: 19px;
+      font-weight: 700;
+      white-space: nowrap;
+      transform: rotate(-22deg);
+    }}
   </style>
 
   <script
@@ -1645,6 +1671,17 @@ def render_index(
 
       document.body.appendChild(captureCopy);
 
+      // 用纯文字 DOM 覆盖整个截图区域，保证保存后的长图带水印。
+      const captureWatermark = document.createElement("div");
+      captureWatermark.className = "capture-watermark-layer";
+      const watermarkCount = Math.max(30, Math.ceil(captureCopy.scrollHeight / 150) * 3);
+      for (let i = 0; i < watermarkCount; i += 1) {{
+        const watermarkItem = document.createElement("span");
+        watermarkItem.textContent = "哪吒攒钱 · 仅供研究";
+        captureWatermark.appendChild(watermarkItem);
+      }}
+      captureCopy.appendChild(captureWatermark);
+
       button.disabled = true;
       button.textContent = "正在生成…";
       result.classList.remove("show");
@@ -1671,21 +1708,34 @@ def render_index(
         // 水印直接画到 Canvas 上，再使用 Blob 输出，避免 toDataURL 的 SecurityError。
         const ctx = canvas.getContext("2d");
         ctx.save();
-        ctx.fillStyle = "rgba(91,112,142,0.10)";
-        ctx.font = "600 20px Arial, sans-serif";
+        // 直接绘制到最终图片，确保手机保存后的图片也包含清晰水印。
+        const markScale = Math.max(1, canvas.width / 760);
+        ctx.fillStyle = "rgba(57,78,110,0.22)";
+        ctx.font = `600 ${{Math.round(28 * markScale)}}px "PingFang SC", "Microsoft YaHei", sans-serif`;
         ctx.textAlign = "center";
         ctx.textBaseline = "middle";
-        const gapX = 230;
-        const gapY = 145;
-        for (let y = -gapY; y < canvas.height + gapY; y += gapY) {{
-          for (let x = -gapX; x < canvas.width + gapX; x += gapX) {{
+        const gapX = Math.round(285 * markScale);
+        const gapY = Math.round(175 * markScale);
+        let row = 0;
+        for (let y = Math.round(70 * markScale); y < canvas.height + gapY; y += gapY) {{
+          const offsetX = row % 2 === 0 ? 0 : Math.round(gapX / 2);
+          for (let x = Math.round(80 * markScale) - offsetX; x < canvas.width + gapX; x += gapX) {{
             ctx.save();
             ctx.translate(x, y);
             ctx.rotate(-22 * Math.PI / 180);
             ctx.fillText("哪吒攒钱 · 仅供研究", 0, 0);
             ctx.restore();
           }}
+          row += 1;
         }}
+
+        // 再加一条底部来源标识，避免长图被局部裁剪后完全丢失来源。
+        ctx.save();
+        ctx.fillStyle = "rgba(57,78,110,0.42)";
+        ctx.font = `600 ${{Math.round(18 * markScale)}}px "PingFang SC", "Microsoft YaHei", sans-serif`;
+        ctx.textAlign = "right";
+        ctx.fillText("哪吒攒钱整理", canvas.width - Math.round(18 * markScale), canvas.height - Math.round(18 * markScale));
+        ctx.restore();
         ctx.restore();
 
         const blob = await new Promise((resolve, reject) => {{
