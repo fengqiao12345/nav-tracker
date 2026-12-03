@@ -278,6 +278,34 @@
       text-align: center;
       font-size: 14px;
     }
+
+    /* Compact layout: shorten webpage and generated long images. */
+    main { padding: 12px 12px 22px; }
+    .header { padding: 16px 16px; border-radius: 15px; }
+    h1 { margin-bottom: 4px; font-size: 22px; }
+    .page-nav { gap: 8px; margin-top: 10px; }
+    .page-nav a { padding: 9px; }
+    .product-list { gap: 7px; margin-top: 9px; }
+    .card { padding: 11px 12px 23px; border-radius: 14px; }
+    .product-name { margin-bottom: 2px; font-size: 16px; }
+    .product-code { font-size: 11px; }
+    .metrics { gap: 6px; margin-top: 9px; }
+    .metric { min-height: 58px; padding: 7px 9px; border-radius: 10px; }
+    .label { margin-bottom: 2px; font-size: 11px; }
+    .value { font-size: 18px; line-height: 1.18; }
+    .asset-change-value { font-size: 15px; line-height: 1.18; }
+    .nav-date { margin-top: 7px; font-size: 11px; line-height: 1.35; }
+    .notice { margin-top: 10px; font-size: 11px; line-height: 1.5; }
+    .card::after { right: 10px; bottom: 6px; font-size: 10px; }
+
+    @media (max-width: 480px) {
+      main { padding: 10px 9px 18px; }
+      .header { padding: 14px; }
+      .product-list { gap: 6px; }
+      .card { padding: 10px 10px 22px; }
+      .metrics { gap: 5px; margin-top: 8px; }
+      .metric { min-height: 55px; padding: 6px 8px; }
+    }
   </style>
 
   <script
@@ -1949,6 +1977,11 @@
       captureCopy.removeAttribute("id");
       captureCopy.classList.add("capture-copy");
 
+      const clonedNav = captureCopy.querySelector(".page-nav");
+      if (clonedNav) clonedNav.remove();
+      const clonedNotice = captureCopy.querySelector(".notice");
+      if (clonedNotice) clonedNotice.remove();
+
       const imageWatermark = document.createElement("div");
       imageWatermark.setAttribute("aria-hidden", "true");
       imageWatermark.style.position = "absolute";
@@ -2018,13 +2051,69 @@
       result.innerHTML = "";
 
       try {
+        // Mobile browsers have much lower canvas memory and dimension limits.
+        // A fixed scale of 2 can make a long product image exceed Safari/WeChat limits.
+        const captureWidth = Math.max(
+          captureCopy.scrollWidth,
+          captureCopy.offsetWidth,
+          1
+        );
+        const captureHeight = Math.max(
+          captureCopy.scrollHeight,
+          captureCopy.offsetHeight,
+          1
+        );
+        const isMobile = window.matchMedia(
+          "(max-width: 760px)"
+        ).matches;
+        const maxCanvasPixels = isMobile
+          ? 10000000
+          : 24000000;
+        const maxCanvasSide = isMobile
+          ? 12000
+          : 16000;
+        const scaleByPixels = Math.sqrt(
+          maxCanvasPixels /
+          (captureWidth * captureHeight)
+        );
+        const scaleBySide = Math.min(
+          maxCanvasSide / captureWidth,
+          maxCanvasSide / captureHeight
+        );
+        const preferredScale = isMobile ? 1 : 2;
+        const safeScale = Math.max(
+          0.6,
+          Math.min(
+            preferredScale,
+            scaleByPixels,
+            scaleBySide
+          )
+        );
+
+        // Wait for layout and fonts before taking the snapshot.
+        if (document.fonts && document.fonts.ready) {
+          await document.fonts.ready;
+        }
+        await new Promise((resolve) =\> {
+          requestAnimationFrame(() =\> {
+            requestAnimationFrame(resolve);
+          });
+        });
+
         const canvas = await html2canvas(
           captureCopy,
           {
             backgroundColor: "#f5f7fb",
-            scale: 2,
+            scale: safeScale,
             useCORS: true,
-            logging: false
+            allowTaint: false,
+            logging: false,
+            scrollX: 0,
+            scrollY: 0,
+            width: captureWidth,
+            height: captureHeight,
+            windowWidth: captureWidth,
+            windowHeight: captureHeight
           }
         );
 
@@ -2056,10 +2145,15 @@
 
       } catch (error) {
         result.classList.add("show");
+        const mobileHint = window.matchMedia(
+          "(max-width: 760px)"
+        ).matches
+          ? "图片较长，手机生成失败。请关闭其他页面后重试，或使用电脑端生成。"
+          : "图片生成失败，请刷新后重试。";
         result.innerHTML =
           '<div class="save-tip">'
           + groupTitle
-          + '图片生成失败，请刷新后重试。'
+          + mobileHint
           + '</div>';
       } finally {
         captureCopy.remove();
