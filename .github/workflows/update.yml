@@ -6,22 +6,20 @@ on:
       - main
 
   schedule:
-    # GitHub Actions 使用 UTC 时间
-    # 以下均已换算为北京时间
+    # GitHub Actions cron uses UTC.
+    # Beijing 00:07-08:07, hourly (UTC previous day 16:07-23:07 and current day 00:07)
+    - cron: '7 16-23,0 * * *'
 
-    # 北京时间每天 06:00、07:00、08:00
-    - cron: '0 22-23,0 * * *'
-
-    # 北京时间每天 08:30、08:45
+    # Beijing 08:30 and 08:45
     - cron: '30,45 0 * * *'
 
-    # 北京时间每天 09:00-09:30，每5分钟运行一次
+    # Beijing 09:00-09:30, every 5 minutes
     - cron: '0-30/5 1 * * *'
 
-    # 北京时间每天 10:00
-    - cron: '0 2 * * *'
+    # Beijing 10:07 and 11:07
+    - cron: '7 2-3 * * *'
 
-    # 北京时间每天 10:30
+    # Beijing 10:30
     - cron: '30 2 * * *'
 
   workflow_dispatch:
@@ -44,7 +42,7 @@ jobs:
       - name: Setup Python
         uses: actions/setup-python@v5
         with:
-          python-version: "3.11"
+          python-version: '3.11'
 
       - name: Install dependencies
         run: |
