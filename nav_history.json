@@ -370,6 +370,13 @@
       "asset_size_wan": 430080.27,
       "asset_date": "2026-12-22",
       "wan_return": 0.42
+    },
+    {
+      "date": "2026-12-23",
+      "nav": 1.003655,
+      "asset_size_wan": 417255.12,
+      "asset_date": "2026-12-23",
+      "wan_return": 0.25
     }
   ],
   "YJ01260445A": [
@@ -432,8 +439,8 @@
     {
       "date": "2026-09-22",
       "nav": 1.001504,
-      "asset_size_wan": 2003.01,
-      "asset_date": "2026-09-22",
+      "asset_size_wan": null,
+      "asset_date": null,
       "wan_return": 2.23
     },
     {
@@ -848,22 +855,22 @@
       "asset_size_wan": 174597.45,
       "asset_date": "2026-12-22",
       "wan_return": -0.71
+    },
+    {
+      "date": "2026-12-23",
+      "nav": 1.006484,
+      "asset_size_wan": 164924.5,
+      "asset_date": "2026-12-23",
+      "wan_return": -0.56
     }
   ],
   "YJ01251204A": [
-    {
-      "date": "2026-09-22",
-      "nav": 1.012791,
-      "asset_size_wan": 250618.87,
-      "asset_date": "2026-09-22",
-      "wan_return": 0.0
-    },
     {
       "date": "2026-09-23",
       "nav": 1.012884,
       "asset_size_wan": 277120.0,
       "asset_date": "2026-09-23",
-      "wan_return": 0.92
+      "wan_return": 0.0
     },
     {
       "date": "2026-09-24",
@@ -1270,6 +1277,13 @@
       "asset_size_wan": 63533.02,
       "asset_date": "2026-12-22",
       "wan_return": -0.75
+    },
+    {
+      "date": "2026-12-23",
+      "nav": 1.014983,
+      "asset_size_wan": 57002.11,
+      "asset_date": "2026-12-23",
+      "wan_return": -0.14
     }
   ],
   "TG01241351B": [
@@ -1304,8 +1318,8 @@
     {
       "date": "2026-09-22",
       "nav": 1.000467,
-      "asset_size_wan": 1744.81,
-      "asset_date": "2026-09-22",
+      "asset_size_wan": null,
+      "asset_date": null,
       "wan_return": 1.22
     },
     {
@@ -1720,6 +1734,13 @@
       "asset_size_wan": 76174.92,
       "asset_date": "2026-12-22",
       "wan_return": -1.18
+    },
+    {
+      "date": "2026-12-23",
+      "nav": 0.996361,
+      "asset_size_wan": 76195.2,
+      "asset_date": "2026-12-23",
+      "wan_return": -1.27
     }
   ],
   "YJ01260954A": [
@@ -2002,6 +2023,13 @@
       "asset_size_wan": 2004.13,
       "asset_date": "2026-12-22",
       "wan_return": 0.69
+    },
+    {
+      "date": "2026-12-23",
+      "nav": 1.00535,
+      "asset_size_wan": 1966.33,
+      "asset_date": "2026-12-23",
+      "wan_return": 0.68
     }
   ],
   "YJ01260607A": [
@@ -2554,6 +2582,13 @@
       "asset_size_wan": null,
       "asset_date": null,
       "wan_return": 0.99
+    },
+    {
+      "date": "2026-12-23",
+      "nav": 1.0092,
+      "asset_size_wan": null,
+      "asset_date": null,
+      "wan_return": 0.99
     }
   ],
   "YJ01260504S": [
@@ -2623,8 +2658,8 @@
     {
       "date": "2026-09-22",
       "nav": 1.000785,
-      "asset_size_wan": 25791.08,
-      "asset_date": "2026-09-22",
+      "asset_size_wan": null,
+      "asset_date": null,
       "wan_return": 0.78
     },
     {
@@ -3039,22 +3074,22 @@
       "asset_size_wan": 54710.44,
       "asset_date": "2026-12-22",
       "wan_return": 0.05
+    },
+    {
+      "date": "2026-12-23",
+      "nav": 1.002079,
+      "asset_size_wan": 54034.21,
+      "asset_date": "2026-12-23",
+      "wan_return": 1.54
     }
   ],
   "YJ01260819A": [
-    {
-      "date": "2026-09-22",
-      "nav": 1.001436,
-      "asset_size_wan": 450.6,
-      "asset_date": "2026-09-22",
-      "wan_return": 0.0
-    },
     {
       "date": "2026-09-23",
       "nav": 1.001535,
       "asset_size_wan": 458.64,
       "asset_date": "2026-09-23",
-      "wan_return": 0.99
+      "wan_return": 0.0
     },
     {
       "date": "2026-09-24",
@@ -3461,6 +3496,13 @@
       "asset_size_wan": 105892.89,
       "asset_date": "2026-12-22",
       "wan_return": 0.55
+    },
+    {
+      "date": "2026-12-23",
+      "nav": 1.006518,
+      "asset_size_wan": 101961.68,
+      "asset_date": "2026-12-23",
+      "wan_return": 0.45
     }
   ],
   "YJ01260609A": [
@@ -3701,6 +3743,13 @@
       "asset_size_wan": 10024.04,
       "asset_date": "2026-12-22",
       "wan_return": 4.08
+    },
+    {
+      "date": "2026-12-23",
+      "nav": 1.003207,
+      "asset_size_wan": 17852.77,
+      "asset_date": "2026-12-23",
+      "wan_return": 4.09
     }
   ],
   "YJ01261067A": [
@@ -3905,6 +3954,13 @@
       "nav": 1.001779,
       "asset_size_wan": 9880.87,
       "asset_date": "2026-12-22",
+      "wan_return": 0.52
+    },
+    {
+      "date": "2026-12-23",
+      "nav": 1.001831,
+      "asset_size_wan": 9864.44,
+      "asset_date": "2026-12-23",
       "wan_return": 0.52
     }
   ],
@@ -4111,22 +4167,22 @@
       "asset_size_wan": 11988.23,
       "asset_date": "2026-12-22",
       "wan_return": 0.52
+    },
+    {
+      "date": "2026-12-23",
+      "nav": 1.001831,
+      "asset_size_wan": 11882.4,
+      "asset_date": "2026-12-23",
+      "wan_return": 0.52
     }
   ],
   "YJ01251202A": [
-    {
-      "date": "2026-09-22",
-      "nav": 1.011575,
-      "asset_size_wan": 510567.0,
-      "asset_date": "2026-09-22",
-      "wan_return": 0.0
-    },
     {
       "date": "2026-09-23",
       "nav": 1.011674,
       "asset_size_wan": 503378.22,
       "asset_date": "2026-09-23",
-      "wan_return": 0.98
+      "wan_return": 0.0
     },
     {
       "date": "2026-09-24",
@@ -4533,22 +4589,22 @@
       "asset_size_wan": 64885.63,
       "asset_date": "2026-12-22",
       "wan_return": -0.86
+    },
+    {
+      "date": "2026-12-23",
+      "nav": 1.010451,
+      "asset_size_wan": 61119.77,
+      "asset_date": "2026-12-23",
+      "wan_return": 0.05
     }
   ],
   "YJ01260820A": [
-    {
-      "date": "2026-09-22",
-      "nav": 1.001914,
-      "asset_size_wan": 100.19,
-      "asset_date": "2026-09-22",
-      "wan_return": 0.0
-    },
     {
       "date": "2026-09-23",
       "nav": 1.002009,
       "asset_size_wan": 100.2,
       "asset_date": "2026-09-23",
-      "wan_return": 0.95
+      "wan_return": 0.0
     },
     {
       "date": "2026-09-24",
@@ -4955,6 +5011,13 @@
       "asset_size_wan": 57149.67,
       "asset_date": "2026-12-22",
       "wan_return": 0.65
+    },
+    {
+      "date": "2026-12-23",
+      "nav": 1.011931,
+      "asset_size_wan": 72252.38,
+      "asset_date": "2026-12-23",
+      "wan_return": 0.62
     }
   ],
   "YJ01261019A": [
@@ -5125,22 +5188,22 @@
       "asset_size_wan": 24596.9,
       "asset_date": "2026-12-22",
       "wan_return": 0.61
+    },
+    {
+      "date": "2026-12-23",
+      "nav": 1.00292,
+      "asset_size_wan": 25132.67,
+      "asset_date": "2026-12-23",
+      "wan_return": 2.73
     }
   ],
   "YJ01260506A": [
-    {
-      "date": "2026-09-22",
-      "nav": 1.002963,
-      "asset_size_wan": 4928.85,
-      "asset_date": "2026-09-22",
-      "wan_return": 0.0
-    },
     {
       "date": "2026-09-23",
       "nav": 1.003081,
       "asset_size_wan": 5008.12,
       "asset_date": "2026-09-23",
-      "wan_return": 1.18
+      "wan_return": 0.0
     },
     {
       "date": "2026-09-24",
@@ -5547,6 +5610,13 @@
       "asset_size_wan": 4918.48,
       "asset_date": "2026-12-22",
       "wan_return": 0.48
+    },
+    {
+      "date": "2026-12-23",
+      "nav": 1.009897,
+      "asset_size_wan": 4993.45,
+      "asset_date": "2026-12-23",
+      "wan_return": 0.48
     }
   ],
   "YJ01260507A": [
@@ -5857,22 +5927,22 @@
       "asset_size_wan": 922.27,
       "asset_date": "2026-12-22",
       "wan_return": 0.46
+    },
+    {
+      "date": "2026-12-23",
+      "nav": 1.004924,
+      "asset_size_wan": 924.78,
+      "asset_date": "2026-12-23",
+      "wan_return": 0.46
     }
   ],
   "YJ01260823A": [
-    {
-      "date": "2026-09-22",
-      "nav": 1.004104,
-      "asset_size_wan": 401.64,
-      "asset_date": "2026-09-22",
-      "wan_return": 0.0
-    },
     {
       "date": "2026-09-23",
       "nav": 1.004192,
       "asset_size_wan": 401.68,
       "asset_date": "2026-09-23",
-      "wan_return": 0.88
+      "wan_return": 0.0
     },
     {
       "date": "2026-09-24",
@@ -6279,6 +6349,13 @@
       "asset_size_wan": 249201.77,
       "asset_date": "2026-12-22",
       "wan_return": -0.01
+    },
+    {
+      "date": "2026-12-23",
+      "nav": 1.011775,
+      "asset_size_wan": 223993.49,
+      "asset_date": "2026-12-23",
+      "wan_return": 0.52
     }
   ],
   "YJ01261025A": [
@@ -6449,6 +6526,13 @@
       "asset_size_wan": 2005.37,
       "asset_date": "2026-12-22",
       "wan_return": 0.67
+    },
+    {
+      "date": "2026-12-23",
+      "nav": 1.00275,
+      "asset_size_wan": 2005.5,
+      "asset_date": "2026-12-23",
+      "wan_return": 0.68
     }
   ],
   "YJ01260864A": [
@@ -6619,6 +6703,13 @@
       "asset_size_wan": 1995.35,
       "asset_date": "2026-12-22",
       "wan_return": 0.67
+    },
+    {
+      "date": "2026-12-23",
+      "nav": 1.002754,
+      "asset_size_wan": 1995.48,
+      "asset_date": "2026-12-23",
+      "wan_return": 0.68
     }
   ]
 }
