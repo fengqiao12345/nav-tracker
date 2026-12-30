@@ -35,6 +35,20 @@
     "enabled": true
   },
   {
+    "name": "添利1个月持有38号B类",
+    "share_code": "XFTLCY0138B",
+    "registration_code": "",
+    "manager": "北银理财",
+    "enabled": true
+  },
+  {
+    "name": "添利3个月持有期36号A",
+    "share_code": "XFTLCY0336A",
+    "registration_code": "",
+    "manager": "北银理财",
+    "enabled": true
+  },
+  {
     "name": "诚享7天27号A",
     "share_code": "YJ01251202A",
     "registration_code": "",
@@ -49,6 +63,13 @@
     "enabled": true
   },
   {
+    "name": "诚享7天31号A",
+    "share_code": "YJ01260817A",
+    "registration_code": "Z7008926000547",
+    "manager": "北银理财",
+    "enabled": true
+  },
+  {
     "name": "诚享7天33号A",
     "share_code": "YJ01260819A",
     "registration_code": "",
@@ -59,6 +80,20 @@
     "name": "诚享7天34号A",
     "share_code": "YJ01260820A",
     "registration_code": "",
+    "manager": "北银理财",
+    "enabled": true
+  },
+  {
+    "name": "诚享7天36号A",
+    "share_code": "YJ01260822A",
+    "registration_code": "Z7008926000545",
+    "manager": "北银理财",
+    "enabled": true
+  },
+  {
+    "name": "诚享7天37号A",
+    "share_code": "YJ01261016A",
+    "registration_code": "Z7008926000679",
     "manager": "北银理财",
     "enabled": true
   },
@@ -91,9 +126,9 @@
     "enabled": true
   },
   {
-    "name": "智远21天1号A",
-    "share_code": "YJ01260823A",
-    "registration_code": "",
+    "name": "诚享30天16号A",
+    "share_code": "YJ01260444A",
+    "registration_code": "Z7008926000271",
     "manager": "北银理财",
     "enabled": true
   },
@@ -107,13 +142,6 @@
   {
     "name": "诚享30天18号A",
     "share_code": "YJ01261025A",
-    "registration_code": "",
-    "manager": "北银理财",
-    "enabled": true
-  },
-  {
-    "name": "智远50天1号A",
-    "share_code": "YJ01260954A",
     "registration_code": "",
     "manager": "北银理财",
     "enabled": true
@@ -133,58 +161,30 @@
     "enabled": true
   },
   {
-    "name": "YJ0126044A",
-    "share_code": "YJ0126044A",
-    "registration_code": "",
-    "manager": "北银理财",
-    "enabled": true
-  },
-  {
-    "name": "YJ01260817A",
-    "share_code": "YJ01260817A",
-    "registration_code": "",
-    "manager": "北银理财",
-    "enabled": true
-  },
-  {
-    "name": "XFTLCY0336A",
-    "share_code": "XFTLCY0336A",
-    "registration_code": "",
-    "manager": "北银理财",
-    "enabled": true
-  },
-  {
-    "name": "XFTLCY0138B",
-    "share_code": "XFTLCY0138B",
-    "registration_code": "",
-    "manager": "北银理财",
-    "enabled": true
-  },
-  {
-    "name": "YJ01261016A",
-    "share_code": "YJ01261016A",
-    "registration_code": "",
-    "manager": "北银理财",
-    "enabled": true
-  },
-  {
-    "name": "YJ01260822A",
-    "share_code": "YJ01260822A",
-    "registration_code": "",
-    "manager": "北银理财",
-    "enabled": true
-  },
-  {
-    "name": "YJ01250361A",
+    "name": "诚享180天1号A",
     "share_code": "YJ01250361A",
+    "registration_code": "Z7008925000407",
+    "manager": "北银理财",
+    "enabled": true
+  },
+  {
+    "name": "智远21天1号A",
+    "share_code": "YJ01260823A",
     "registration_code": "",
     "manager": "北银理财",
     "enabled": true
   },
   {
-    "name": "YJ01261172A",
-    "share_code": "YJ01261172A",
+    "name": "智远50天1号A",
+    "share_code": "YJ01260954A",
     "registration_code": "",
+    "manager": "北银理财",
+    "enabled": true
+  },
+  {
+    "name": "全球配置45天1号A",
+    "share_code": "YJ01261172A",
+    "registration_code": "Z7008926000776",
     "manager": "北银理财",
     "enabled": true
   }
