@@ -7075,5 +7075,1566 @@
       "asset_date": "2026-12-29",
       "wan_return": 0.68
     }
+  ],
+  "YJ01260817A": [
+    {
+      "date": "2026-09-30",
+      "nav": 1.006146,
+      "asset_size_wan": 88.03,
+      "asset_date": "2026-09-30",
+      "wan_return": 0.0
+    },
+    {
+      "date": "2026-10-08",
+      "nav": 1.006858,
+      "asset_size_wan": 88.09,
+      "asset_date": "2026-10-08",
+      "wan_return": 7.08
+    },
+    {
+      "date": "2026-10-09",
+      "nav": 1.006947,
+      "asset_size_wan": 88.1,
+      "asset_date": "2026-10-09",
+      "wan_return": 0.88
+    },
+    {
+      "date": "2026-10-12",
+      "nav": 1.007234,
+      "asset_size_wan": 88.12,
+      "asset_date": "2026-10-12",
+      "wan_return": 2.85
+    },
+    {
+      "date": "2026-10-13",
+      "nav": 1.007324,
+      "asset_size_wan": 88.13,
+      "asset_date": "2026-10-13",
+      "wan_return": 0.89
+    },
+    {
+      "date": "2026-10-14",
+      "nav": 1.007421,
+      "asset_size_wan": 88.14,
+      "asset_date": "2026-10-14",
+      "wan_return": 0.96
+    },
+    {
+      "date": "2026-10-15",
+      "nav": 1.007533,
+      "asset_size_wan": 88.15,
+      "asset_date": "2026-10-15",
+      "wan_return": 1.11
+    },
+    {
+      "date": "2026-10-16",
+      "nav": 1.007622,
+      "asset_size_wan": 88.16,
+      "asset_date": "2026-10-16",
+      "wan_return": 0.88
+    },
+    {
+      "date": "2026-10-19",
+      "nav": 1.007891,
+      "asset_size_wan": 88.18,
+      "asset_date": "2026-10-19",
+      "wan_return": 2.67
+    },
+    {
+      "date": "2026-10-20",
+      "nav": 1.008029,
+      "asset_size_wan": 88.19,
+      "asset_date": "2026-10-20",
+      "wan_return": 1.37
+    },
+    {
+      "date": "2026-10-21",
+      "nav": 1.008135,
+      "asset_size_wan": 88.2,
+      "asset_date": "2026-10-21",
+      "wan_return": 1.05
+    },
+    {
+      "date": "2026-10-22",
+      "nav": 1.008234,
+      "asset_size_wan": 88.21,
+      "asset_date": "2026-10-22",
+      "wan_return": 0.98
+    },
+    {
+      "date": "2026-10-23",
+      "nav": 1.008324,
+      "asset_size_wan": 88.22,
+      "asset_date": "2026-10-23",
+      "wan_return": 0.89
+    },
+    {
+      "date": "2026-10-26",
+      "nav": 1.008606,
+      "asset_size_wan": 88.24,
+      "asset_date": "2026-10-26",
+      "wan_return": 2.8
+    },
+    {
+      "date": "2026-10-27",
+      "nav": 1.008695,
+      "asset_size_wan": 88.25,
+      "asset_date": "2026-10-27",
+      "wan_return": 0.88
+    },
+    {
+      "date": "2026-10-28",
+      "nav": 1.008787,
+      "asset_size_wan": 88.26,
+      "asset_date": "2026-10-28",
+      "wan_return": 0.91
+    },
+    {
+      "date": "2026-10-29",
+      "nav": 1.008876,
+      "asset_size_wan": 88.27,
+      "asset_date": "2026-10-29",
+      "wan_return": 0.88
+    },
+    {
+      "date": "2026-10-30",
+      "nav": 1.008905,
+      "asset_size_wan": 88.27,
+      "asset_date": "2026-10-30",
+      "wan_return": 0.29
+    },
+    {
+      "date": "2026-11-02",
+      "nav": 1.008993,
+      "asset_size_wan": 88.28,
+      "asset_date": "2026-11-02",
+      "wan_return": 0.87
+    },
+    {
+      "date": "2026-11-03",
+      "nav": 1.009064,
+      "asset_size_wan": 88.28,
+      "asset_date": "2026-11-03",
+      "wan_return": 0.7
+    },
+    {
+      "date": "2026-11-04",
+      "nav": 1.009135,
+      "asset_size_wan": 88.29,
+      "asset_date": "2026-11-04",
+      "wan_return": 0.7
+    },
+    {
+      "date": "2026-11-05",
+      "nav": 1.009207,
+      "asset_size_wan": 88.3,
+      "asset_date": "2026-11-05",
+      "wan_return": 0.71
+    },
+    {
+      "date": "2026-11-06",
+      "nav": 1.009278,
+      "asset_size_wan": 88.3,
+      "asset_date": "2026-11-06",
+      "wan_return": 0.7
+    },
+    {
+      "date": "2026-11-09",
+      "nav": 1.009492,
+      "asset_size_wan": 88.32,
+      "asset_date": "2026-11-09",
+      "wan_return": 2.12
+    },
+    {
+      "date": "2026-11-10",
+      "nav": 1.009563,
+      "asset_size_wan": 88.33,
+      "asset_date": "2026-11-10",
+      "wan_return": 0.7
+    },
+    {
+      "date": "2026-11-11",
+      "nav": 1.009634,
+      "asset_size_wan": 88.33,
+      "asset_date": "2026-11-11",
+      "wan_return": 0.7
+    },
+    {
+      "date": "2026-11-12",
+      "nav": 1.009705,
+      "asset_size_wan": 88.34,
+      "asset_date": "2026-11-12",
+      "wan_return": 0.7
+    },
+    {
+      "date": "2026-11-13",
+      "nav": 1.009777,
+      "asset_size_wan": 88.34,
+      "asset_date": "2026-11-13",
+      "wan_return": 0.71
+    },
+    {
+      "date": "2026-11-16",
+      "nav": 1.00999,
+      "asset_size_wan": 88.36,
+      "asset_date": "2026-11-16",
+      "wan_return": 2.11
+    },
+    {
+      "date": "2026-11-17",
+      "nav": 1.010062,
+      "asset_size_wan": 88.37,
+      "asset_date": "2026-11-17",
+      "wan_return": 0.71
+    },
+    {
+      "date": "2026-11-18",
+      "nav": 1.010133,
+      "asset_size_wan": 88.38,
+      "asset_date": "2026-11-18",
+      "wan_return": 0.7
+    },
+    {
+      "date": "2026-11-19",
+      "nav": 1.010204,
+      "asset_size_wan": 88.38,
+      "asset_date": "2026-11-19",
+      "wan_return": 0.7
+    },
+    {
+      "date": "2026-11-20",
+      "nav": 1.010275,
+      "asset_size_wan": 88.39,
+      "asset_date": "2026-11-20",
+      "wan_return": 0.7
+    },
+    {
+      "date": "2026-11-23",
+      "nav": 1.010489,
+      "asset_size_wan": 88.41,
+      "asset_date": "2026-11-23",
+      "wan_return": 2.12
+    },
+    {
+      "date": "2026-11-24",
+      "nav": 1.01056,
+      "asset_size_wan": 88.41,
+      "asset_date": "2026-11-24",
+      "wan_return": 0.7
+    },
+    {
+      "date": "2026-11-25",
+      "nav": 1.010632,
+      "asset_size_wan": 88.42,
+      "asset_date": "2026-11-25",
+      "wan_return": 0.71
+    },
+    {
+      "date": "2026-11-26",
+      "nav": 1.010703,
+      "asset_size_wan": 88.43,
+      "asset_date": "2026-11-26",
+      "wan_return": 0.7
+    },
+    {
+      "date": "2026-11-27",
+      "nav": 1.010774,
+      "asset_size_wan": 88.43,
+      "asset_date": "2026-11-27",
+      "wan_return": 0.7
+    },
+    {
+      "date": "2026-11-30",
+      "nav": 1.010988,
+      "asset_size_wan": 88.45,
+      "asset_date": "2026-11-30",
+      "wan_return": 2.12
+    },
+    {
+      "date": "2026-12-01",
+      "nav": 1.011059,
+      "asset_size_wan": 88.46,
+      "asset_date": "2026-12-01",
+      "wan_return": 0.7
+    },
+    {
+      "date": "2026-12-02",
+      "nav": 1.01113,
+      "asset_size_wan": 88.46,
+      "asset_date": "2026-12-02",
+      "wan_return": 0.7
+    },
+    {
+      "date": "2026-12-03",
+      "nav": 1.011201,
+      "asset_size_wan": 88.47,
+      "asset_date": "2026-12-03",
+      "wan_return": 0.7
+    },
+    {
+      "date": "2026-12-04",
+      "nav": 1.011273,
+      "asset_size_wan": 88.48,
+      "asset_date": "2026-12-04",
+      "wan_return": 0.71
+    },
+    {
+      "date": "2026-12-07",
+      "nav": 1.011486,
+      "asset_size_wan": 88.49,
+      "asset_date": "2026-12-07",
+      "wan_return": 2.11
+    },
+    {
+      "date": "2026-12-08",
+      "nav": 1.011558,
+      "asset_size_wan": 88.5,
+      "asset_date": "2026-12-08",
+      "wan_return": 0.71
+    },
+    {
+      "date": "2026-12-09",
+      "nav": 1.011629,
+      "asset_size_wan": 88.51,
+      "asset_date": "2026-12-09",
+      "wan_return": 0.7
+    },
+    {
+      "date": "2026-12-10",
+      "nav": 1.0117,
+      "asset_size_wan": 88.51,
+      "asset_date": "2026-12-10",
+      "wan_return": 0.7
+    },
+    {
+      "date": "2026-12-11",
+      "nav": 1.011771,
+      "asset_size_wan": 88.52,
+      "asset_date": "2026-12-11",
+      "wan_return": 0.7
+    },
+    {
+      "date": "2026-12-14",
+      "nav": 1.011985,
+      "asset_size_wan": 88.54,
+      "asset_date": "2026-12-14",
+      "wan_return": 2.12
+    },
+    {
+      "date": "2026-12-15",
+      "nav": 1.012366,
+      "asset_size_wan": 88.57,
+      "asset_date": "2026-12-15",
+      "wan_return": 3.76
+    },
+    {
+      "date": "2026-12-16",
+      "nav": 1.012782,
+      "asset_size_wan": 88.61,
+      "asset_date": "2026-12-16",
+      "wan_return": 4.11
+    },
+    {
+      "date": "2026-12-17",
+      "nav": 1.012853,
+      "asset_size_wan": 88.61,
+      "asset_date": "2026-12-17",
+      "wan_return": 0.7
+    },
+    {
+      "date": "2026-12-18",
+      "nav": 1.012925,
+      "asset_size_wan": 88.62,
+      "asset_date": "2026-12-18",
+      "wan_return": 0.71
+    },
+    {
+      "date": "2026-12-21",
+      "nav": 1.013141,
+      "asset_size_wan": 88.64,
+      "asset_date": "2026-12-21",
+      "wan_return": 2.13
+    },
+    {
+      "date": "2026-12-22",
+      "nav": 1.013786,
+      "asset_size_wan": 88.69,
+      "asset_date": "2026-12-22",
+      "wan_return": 6.37
+    },
+    {
+      "date": "2026-12-23",
+      "nav": 1.013861,
+      "asset_size_wan": 88.7,
+      "asset_date": "2026-12-23",
+      "wan_return": 0.74
+    },
+    {
+      "date": "2026-12-24",
+      "nav": 1.013935,
+      "asset_size_wan": 88.71,
+      "asset_date": "2026-12-24",
+      "wan_return": 0.73
+    },
+    {
+      "date": "2026-12-25",
+      "nav": 1.013989,
+      "asset_size_wan": 30089.75,
+      "asset_date": "2026-12-25",
+      "wan_return": 0.53
+    },
+    {
+      "date": "2026-12-28",
+      "nav": 1.014134,
+      "asset_size_wan": 30094.05,
+      "asset_date": "2026-12-28",
+      "wan_return": 1.43
+    },
+    {
+      "date": "2026-12-29",
+      "nav": 1.014185,
+      "asset_size_wan": 59922.58,
+      "asset_date": "2026-12-29",
+      "wan_return": 0.5
+    }
+  ],
+  "XFTLCY0336A": [
+    {
+      "date": "2026-12-24",
+      "nav": 1.0,
+      "asset_size_wan": null,
+      "asset_date": null,
+      "wan_return": 0.0
+    },
+    {
+      "date": "2026-12-25",
+      "nav": 1.0,
+      "asset_size_wan": null,
+      "asset_date": null,
+      "wan_return": 0.0
+    },
+    {
+      "date": "2026-12-28",
+      "nav": 1.0,
+      "asset_size_wan": null,
+      "asset_date": null,
+      "wan_return": 0.0
+    }
+  ],
+  "XFTLCY0138B": [
+    {
+      "date": "2026-12-09",
+      "nav": 1.0,
+      "asset_size_wan": null,
+      "asset_date": null,
+      "wan_return": 0.0
+    },
+    {
+      "date": "2026-12-10",
+      "nav": 1.0,
+      "asset_size_wan": null,
+      "asset_date": null,
+      "wan_return": 0.0
+    },
+    {
+      "date": "2026-12-11",
+      "nav": 1.0,
+      "asset_size_wan": null,
+      "asset_date": null,
+      "wan_return": 0.0
+    },
+    {
+      "date": "2026-12-14",
+      "nav": 1.0,
+      "asset_size_wan": null,
+      "asset_date": null,
+      "wan_return": 0.0
+    },
+    {
+      "date": "2026-12-15",
+      "nav": 1.0,
+      "asset_size_wan": null,
+      "asset_date": null,
+      "wan_return": 0.0
+    },
+    {
+      "date": "2026-12-16",
+      "nav": 1.0,
+      "asset_size_wan": null,
+      "asset_date": null,
+      "wan_return": 0.0
+    },
+    {
+      "date": "2026-12-17",
+      "nav": 1.0,
+      "asset_size_wan": null,
+      "asset_date": null,
+      "wan_return": 0.0
+    },
+    {
+      "date": "2026-12-18",
+      "nav": 1.0,
+      "asset_size_wan": null,
+      "asset_date": null,
+      "wan_return": 0.0
+    },
+    {
+      "date": "2026-12-21",
+      "nav": 1.0,
+      "asset_size_wan": null,
+      "asset_date": null,
+      "wan_return": 0.0
+    },
+    {
+      "date": "2026-12-22",
+      "nav": 1.0003,
+      "asset_size_wan": null,
+      "asset_date": null,
+      "wan_return": 3.0
+    },
+    {
+      "date": "2026-12-23",
+      "nav": 1.0006,
+      "asset_size_wan": null,
+      "asset_date": null,
+      "wan_return": 3.0
+    },
+    {
+      "date": "2026-12-24",
+      "nav": 1.0007,
+      "asset_size_wan": null,
+      "asset_date": null,
+      "wan_return": 1.0
+    },
+    {
+      "date": "2026-12-25",
+      "nav": 1.0007,
+      "asset_size_wan": null,
+      "asset_date": null,
+      "wan_return": 0.0
+    },
+    {
+      "date": "2026-12-28",
+      "nav": 1.001,
+      "asset_size_wan": null,
+      "asset_date": null,
+      "wan_return": 3.0
+    },
+    {
+      "date": "2026-12-29",
+      "nav": 1.002,
+      "asset_size_wan": null,
+      "asset_date": null,
+      "wan_return": 9.99
+    }
+  ],
+  "YJ01261016A": [
+    {
+      "date": "2026-11-17",
+      "nav": 1.000078,
+      "asset_size_wan": 54.0,
+      "asset_date": "2026-11-17",
+      "wan_return": 0.0
+    },
+    {
+      "date": "2026-11-18",
+      "nav": 1.000142,
+      "asset_size_wan": 54.01,
+      "asset_date": "2026-11-18",
+      "wan_return": 0.64
+    },
+    {
+      "date": "2026-11-19",
+      "nav": 1.000206,
+      "asset_size_wan": 54.01,
+      "asset_date": "2026-11-19",
+      "wan_return": 0.64
+    },
+    {
+      "date": "2026-11-20",
+      "nav": 1.00027,
+      "asset_size_wan": 54.01,
+      "asset_date": "2026-11-20",
+      "wan_return": 0.64
+    },
+    {
+      "date": "2026-11-23",
+      "nav": 1.000462,
+      "asset_size_wan": 54.02,
+      "asset_date": "2026-11-23",
+      "wan_return": 1.92
+    },
+    {
+      "date": "2026-11-24",
+      "nav": 1.000525,
+      "asset_size_wan": 54.03,
+      "asset_date": "2026-11-24",
+      "wan_return": 0.63
+    },
+    {
+      "date": "2026-11-25",
+      "nav": 1.000589,
+      "asset_size_wan": 54.03,
+      "asset_date": "2026-11-25",
+      "wan_return": 0.64
+    },
+    {
+      "date": "2026-11-26",
+      "nav": 1.000653,
+      "asset_size_wan": 54.04,
+      "asset_date": "2026-11-26",
+      "wan_return": 0.64
+    },
+    {
+      "date": "2026-11-27",
+      "nav": 1.000717,
+      "asset_size_wan": 54.04,
+      "asset_date": "2026-11-27",
+      "wan_return": 0.64
+    },
+    {
+      "date": "2026-11-30",
+      "nav": 1.000909,
+      "asset_size_wan": 54.05,
+      "asset_date": "2026-11-30",
+      "wan_return": 1.92
+    },
+    {
+      "date": "2026-12-01",
+      "nav": 1.000973,
+      "asset_size_wan": 54.05,
+      "asset_date": "2026-12-01",
+      "wan_return": 0.64
+    },
+    {
+      "date": "2026-12-02",
+      "nav": 1.001037,
+      "asset_size_wan": 54.06,
+      "asset_date": "2026-12-02",
+      "wan_return": 0.64
+    },
+    {
+      "date": "2026-12-03",
+      "nav": 1.001101,
+      "asset_size_wan": 54.06,
+      "asset_date": "2026-12-03",
+      "wan_return": 0.64
+    },
+    {
+      "date": "2026-12-04",
+      "nav": 1.001165,
+      "asset_size_wan": 54.06,
+      "asset_date": "2026-12-04",
+      "wan_return": 0.64
+    },
+    {
+      "date": "2026-12-07",
+      "nav": 1.001357,
+      "asset_size_wan": 54.07,
+      "asset_date": "2026-12-07",
+      "wan_return": 1.92
+    },
+    {
+      "date": "2026-12-08",
+      "nav": 1.00142,
+      "asset_size_wan": 54.08,
+      "asset_date": "2026-12-08",
+      "wan_return": 0.63
+    },
+    {
+      "date": "2026-12-09",
+      "nav": 1.00149,
+      "asset_size_wan": 54.08,
+      "asset_date": "2026-12-09",
+      "wan_return": 0.7
+    },
+    {
+      "date": "2026-12-10",
+      "nav": 1.001559,
+      "asset_size_wan": 54.08,
+      "asset_date": "2026-12-10",
+      "wan_return": 0.69
+    },
+    {
+      "date": "2026-12-11",
+      "nav": 1.001628,
+      "asset_size_wan": 54.09,
+      "asset_date": "2026-12-11",
+      "wan_return": 0.69
+    },
+    {
+      "date": "2026-12-14",
+      "nav": 1.001835,
+      "asset_size_wan": 54.1,
+      "asset_date": "2026-12-14",
+      "wan_return": 2.07
+    },
+    {
+      "date": "2026-12-15",
+      "nav": 1.002199,
+      "asset_size_wan": 54.12,
+      "asset_date": "2026-12-15",
+      "wan_return": 3.63
+    },
+    {
+      "date": "2026-12-16",
+      "nav": 1.002597,
+      "asset_size_wan": 54.14,
+      "asset_date": "2026-12-16",
+      "wan_return": 3.97
+    },
+    {
+      "date": "2026-12-17",
+      "nav": 1.002666,
+      "asset_size_wan": 54.14,
+      "asset_date": "2026-12-17",
+      "wan_return": 0.69
+    },
+    {
+      "date": "2026-12-18",
+      "nav": 1.002735,
+      "asset_size_wan": 54.15,
+      "asset_date": "2026-12-18",
+      "wan_return": 0.69
+    },
+    {
+      "date": "2026-12-21",
+      "nav": 1.002943,
+      "asset_size_wan": 54.16,
+      "asset_date": "2026-12-21",
+      "wan_return": 2.07
+    },
+    {
+      "date": "2026-12-22",
+      "nav": 1.003532,
+      "asset_size_wan": 54.19,
+      "asset_date": "2026-12-22",
+      "wan_return": 5.87
+    },
+    {
+      "date": "2026-12-23",
+      "nav": 1.003601,
+      "asset_size_wan": 54.19,
+      "asset_date": "2026-12-23",
+      "wan_return": 0.69
+    },
+    {
+      "date": "2026-12-24",
+      "nav": 1.003671,
+      "asset_size_wan": 54.2,
+      "asset_date": "2026-12-24",
+      "wan_return": 0.7
+    },
+    {
+      "date": "2026-12-25",
+      "nav": 1.00374,
+      "asset_size_wan": 54.2,
+      "asset_date": "2026-12-25",
+      "wan_return": 0.69
+    },
+    {
+      "date": "2026-12-28",
+      "nav": 1.003948,
+      "asset_size_wan": 54.21,
+      "asset_date": "2026-12-28",
+      "wan_return": 2.07
+    },
+    {
+      "date": "2026-12-29",
+      "nav": 1.004018,
+      "asset_size_wan": 59.22,
+      "asset_date": "2026-12-29",
+      "wan_return": 0.7
+    }
+  ],
+  "YJ01260822A": [
+    {
+      "date": "2026-11-13",
+      "nav": 1.000078,
+      "asset_size_wan": 60.0,
+      "asset_date": "2026-11-13",
+      "wan_return": 0.0
+    },
+    {
+      "date": "2026-11-16",
+      "nav": 1.000271,
+      "asset_size_wan": 60.02,
+      "asset_date": "2026-11-16",
+      "wan_return": 1.93
+    },
+    {
+      "date": "2026-11-17",
+      "nav": 1.000335,
+      "asset_size_wan": 60.02,
+      "asset_date": "2026-11-17",
+      "wan_return": 0.64
+    },
+    {
+      "date": "2026-11-18",
+      "nav": 1.0004,
+      "asset_size_wan": 60.02,
+      "asset_date": "2026-11-18",
+      "wan_return": 0.65
+    },
+    {
+      "date": "2026-11-19",
+      "nav": 1.000464,
+      "asset_size_wan": 60.03,
+      "asset_date": "2026-11-19",
+      "wan_return": 0.64
+    },
+    {
+      "date": "2026-11-20",
+      "nav": 1.000528,
+      "asset_size_wan": 60.03,
+      "asset_date": "2026-11-20",
+      "wan_return": 0.64
+    },
+    {
+      "date": "2026-11-23",
+      "nav": 1.000721,
+      "asset_size_wan": 60.04,
+      "asset_date": "2026-11-23",
+      "wan_return": 1.93
+    },
+    {
+      "date": "2026-11-24",
+      "nav": 1.000785,
+      "asset_size_wan": 60.05,
+      "asset_date": "2026-11-24",
+      "wan_return": 0.64
+    },
+    {
+      "date": "2026-11-25",
+      "nav": 1.00085,
+      "asset_size_wan": 60.05,
+      "asset_date": "2026-11-25",
+      "wan_return": 0.65
+    },
+    {
+      "date": "2026-11-26",
+      "nav": 1.000914,
+      "asset_size_wan": 60.05,
+      "asset_date": "2026-11-26",
+      "wan_return": 0.64
+    },
+    {
+      "date": "2026-11-27",
+      "nav": 1.000978,
+      "asset_size_wan": 60.06,
+      "asset_date": "2026-11-27",
+      "wan_return": 0.64
+    },
+    {
+      "date": "2026-11-30",
+      "nav": 1.001171,
+      "asset_size_wan": 60.07,
+      "asset_date": "2026-11-30",
+      "wan_return": 1.93
+    },
+    {
+      "date": "2026-12-01",
+      "nav": 1.001235,
+      "asset_size_wan": 60.07,
+      "asset_date": "2026-12-01",
+      "wan_return": 0.64
+    },
+    {
+      "date": "2026-12-02",
+      "nav": 1.0013,
+      "asset_size_wan": 60.08,
+      "asset_date": "2026-12-02",
+      "wan_return": 0.65
+    },
+    {
+      "date": "2026-12-03",
+      "nav": 1.001364,
+      "asset_size_wan": 60.08,
+      "asset_date": "2026-12-03",
+      "wan_return": 0.64
+    },
+    {
+      "date": "2026-12-04",
+      "nav": 1.001428,
+      "asset_size_wan": 60.09,
+      "asset_date": "2026-12-04",
+      "wan_return": 0.64
+    },
+    {
+      "date": "2026-12-07",
+      "nav": 1.001621,
+      "asset_size_wan": 60.1,
+      "asset_date": "2026-12-07",
+      "wan_return": 1.93
+    },
+    {
+      "date": "2026-12-08",
+      "nav": 1.001685,
+      "asset_size_wan": 60.1,
+      "asset_date": "2026-12-08",
+      "wan_return": 0.64
+    },
+    {
+      "date": "2026-12-09",
+      "nav": 1.001755,
+      "asset_size_wan": 60.11,
+      "asset_date": "2026-12-09",
+      "wan_return": 0.7
+    },
+    {
+      "date": "2026-12-10",
+      "nav": 1.001824,
+      "asset_size_wan": 60.11,
+      "asset_date": "2026-12-10",
+      "wan_return": 0.69
+    },
+    {
+      "date": "2026-12-11",
+      "nav": 1.001894,
+      "asset_size_wan": 60.11,
+      "asset_date": "2026-12-11",
+      "wan_return": 0.7
+    },
+    {
+      "date": "2026-12-14",
+      "nav": 1.002102,
+      "asset_size_wan": 60.13,
+      "asset_date": "2026-12-14",
+      "wan_return": 2.08
+    },
+    {
+      "date": "2026-12-15",
+      "nav": 1.002482,
+      "asset_size_wan": 60.15,
+      "asset_date": "2026-12-15",
+      "wan_return": 3.79
+    },
+    {
+      "date": "2026-12-16",
+      "nav": 1.002898,
+      "asset_size_wan": 60.17,
+      "asset_date": "2026-12-16",
+      "wan_return": 4.15
+    },
+    {
+      "date": "2026-12-17",
+      "nav": 1.002967,
+      "asset_size_wan": 60.18,
+      "asset_date": "2026-12-17",
+      "wan_return": 0.69
+    },
+    {
+      "date": "2026-12-18",
+      "nav": 1.003037,
+      "asset_size_wan": 60.18,
+      "asset_date": "2026-12-18",
+      "wan_return": 0.7
+    },
+    {
+      "date": "2026-12-21",
+      "nav": 1.003245,
+      "asset_size_wan": 60.19,
+      "asset_date": "2026-12-21",
+      "wan_return": 2.07
+    },
+    {
+      "date": "2026-12-22",
+      "nav": 1.003835,
+      "asset_size_wan": 60.23,
+      "asset_date": "2026-12-22",
+      "wan_return": 5.88
+    },
+    {
+      "date": "2026-12-23",
+      "nav": 1.003905,
+      "asset_size_wan": 60.23,
+      "asset_date": "2026-12-23",
+      "wan_return": 0.7
+    },
+    {
+      "date": "2026-12-24",
+      "nav": 1.003975,
+      "asset_size_wan": 60.24,
+      "asset_date": "2026-12-24",
+      "wan_return": 0.7
+    },
+    {
+      "date": "2026-12-25",
+      "nav": 1.004044,
+      "asset_size_wan": 60.24,
+      "asset_date": "2026-12-25",
+      "wan_return": 0.69
+    },
+    {
+      "date": "2026-12-28",
+      "nav": 1.004254,
+      "asset_size_wan": 60.26,
+      "asset_date": "2026-12-28",
+      "wan_return": 2.09
+    },
+    {
+      "date": "2026-12-29",
+      "nav": 1.004323,
+      "asset_size_wan": 60.26,
+      "asset_date": "2026-12-29",
+      "wan_return": 0.69
+    }
+  ],
+  "YJ01250361A": [
+    {
+      "date": "2026-09-30",
+      "nav": 1.029829,
+      "asset_size_wan": 15743.12,
+      "asset_date": "2026-09-30",
+      "wan_return": 0.0
+    },
+    {
+      "date": "2026-10-08",
+      "nav": 1.029994,
+      "asset_size_wan": 15743.59,
+      "asset_date": "2026-10-08",
+      "wan_return": 1.6
+    },
+    {
+      "date": "2026-10-09",
+      "nav": 1.030078,
+      "asset_size_wan": 15700.95,
+      "asset_date": "2026-10-09",
+      "wan_return": 0.82
+    },
+    {
+      "date": "2026-10-12",
+      "nav": 1.03031,
+      "asset_size_wan": 15630.65,
+      "asset_date": "2026-10-12",
+      "wan_return": 2.25
+    },
+    {
+      "date": "2026-10-13",
+      "nav": 1.030514,
+      "asset_size_wan": 15389.19,
+      "asset_date": "2026-10-13",
+      "wan_return": 1.98
+    },
+    {
+      "date": "2026-10-14",
+      "nav": 1.030635,
+      "asset_size_wan": 15278.63,
+      "asset_date": "2026-10-14",
+      "wan_return": 1.17
+    },
+    {
+      "date": "2026-10-15",
+      "nav": 1.030873,
+      "asset_size_wan": 15220.65,
+      "asset_date": "2026-10-15",
+      "wan_return": 2.31
+    },
+    {
+      "date": "2026-10-16",
+      "nav": 1.03083,
+      "asset_size_wan": 15146.58,
+      "asset_date": "2026-10-16",
+      "wan_return": -0.42
+    },
+    {
+      "date": "2026-10-19",
+      "nav": 1.031031,
+      "asset_size_wan": 15143.89,
+      "asset_date": "2026-10-19",
+      "wan_return": 1.95
+    },
+    {
+      "date": "2026-10-20",
+      "nav": 1.031202,
+      "asset_size_wan": 14427.66,
+      "asset_date": "2026-10-20",
+      "wan_return": 1.66
+    },
+    {
+      "date": "2026-10-21",
+      "nav": 1.031357,
+      "asset_size_wan": 14416.66,
+      "asset_date": "2026-10-21",
+      "wan_return": 1.5
+    },
+    {
+      "date": "2026-10-22",
+      "nav": 1.031342,
+      "asset_size_wan": 14416.45,
+      "asset_date": "2026-10-22",
+      "wan_return": -0.15
+    },
+    {
+      "date": "2026-10-23",
+      "nav": 1.031318,
+      "asset_size_wan": 14287.85,
+      "asset_date": "2026-10-23",
+      "wan_return": -0.23
+    },
+    {
+      "date": "2026-10-26",
+      "nav": 1.031396,
+      "asset_size_wan": 14272.66,
+      "asset_date": "2026-10-26",
+      "wan_return": 0.76
+    },
+    {
+      "date": "2026-10-27",
+      "nav": 1.031519,
+      "asset_size_wan": 14078.05,
+      "asset_date": "2026-10-27",
+      "wan_return": 1.19
+    },
+    {
+      "date": "2026-10-28",
+      "nav": 1.031607,
+      "asset_size_wan": 14052.2,
+      "asset_date": "2026-10-28",
+      "wan_return": 0.85
+    },
+    {
+      "date": "2026-10-29",
+      "nav": 1.031602,
+      "asset_size_wan": 14037.8,
+      "asset_date": "2026-10-29",
+      "wan_return": -0.05
+    },
+    {
+      "date": "2026-10-30",
+      "nav": 1.031209,
+      "asset_size_wan": 14022.23,
+      "asset_date": "2026-10-30",
+      "wan_return": -3.81
+    },
+    {
+      "date": "2026-11-02",
+      "nav": 1.030409,
+      "asset_size_wan": 13986.74,
+      "asset_date": "2026-11-02",
+      "wan_return": -7.76
+    },
+    {
+      "date": "2026-11-03",
+      "nav": 1.03049,
+      "asset_size_wan": 13923.42,
+      "asset_date": "2026-11-03",
+      "wan_return": 0.79
+    },
+    {
+      "date": "2026-11-04",
+      "nav": 1.031005,
+      "asset_size_wan": 13493.44,
+      "asset_date": "2026-11-04",
+      "wan_return": 5.0
+    },
+    {
+      "date": "2026-11-05",
+      "nav": 1.031172,
+      "asset_size_wan": 13280.33,
+      "asset_date": "2026-11-05",
+      "wan_return": 1.62
+    },
+    {
+      "date": "2026-11-06",
+      "nav": 1.031229,
+      "asset_size_wan": 13230.57,
+      "asset_date": "2026-11-06",
+      "wan_return": 0.55
+    },
+    {
+      "date": "2026-11-09",
+      "nav": 1.03146,
+      "asset_size_wan": 13219.19,
+      "asset_date": "2026-11-09",
+      "wan_return": 2.24
+    },
+    {
+      "date": "2026-11-10",
+      "nav": 1.03141,
+      "asset_size_wan": 13167.15,
+      "asset_date": "2026-11-10",
+      "wan_return": -0.48
+    },
+    {
+      "date": "2026-11-11",
+      "nav": 1.03115,
+      "asset_size_wan": 13163.73,
+      "asset_date": "2026-11-11",
+      "wan_return": -2.52
+    },
+    {
+      "date": "2026-11-12",
+      "nav": 1.030726,
+      "asset_size_wan": 13146.35,
+      "asset_date": "2026-11-12",
+      "wan_return": -4.11
+    },
+    {
+      "date": "2026-11-13",
+      "nav": 1.030017,
+      "asset_size_wan": 13057.48,
+      "asset_date": "2026-11-13",
+      "wan_return": -6.88
+    },
+    {
+      "date": "2026-11-16",
+      "nav": 1.02926,
+      "asset_size_wan": 12793.82,
+      "asset_date": "2026-11-16",
+      "wan_return": -7.35
+    },
+    {
+      "date": "2026-11-17",
+      "nav": 1.028751,
+      "asset_size_wan": 12496.91,
+      "asset_date": "2026-11-17",
+      "wan_return": -4.95
+    },
+    {
+      "date": "2026-11-18",
+      "nav": 1.028947,
+      "asset_size_wan": 11734.14,
+      "asset_date": "2026-11-18",
+      "wan_return": 1.91
+    },
+    {
+      "date": "2026-11-19",
+      "nav": 1.029145,
+      "asset_size_wan": 11433.85,
+      "asset_date": "2026-11-19",
+      "wan_return": 1.92
+    },
+    {
+      "date": "2026-11-20",
+      "nav": 1.029298,
+      "asset_size_wan": 11173.99,
+      "asset_date": "2026-11-20",
+      "wan_return": 1.49
+    },
+    {
+      "date": "2026-11-23",
+      "nav": 1.029219,
+      "asset_size_wan": 11085.33,
+      "asset_date": "2026-11-23",
+      "wan_return": -0.77
+    },
+    {
+      "date": "2026-11-24",
+      "nav": 1.028894,
+      "asset_size_wan": 10947.2,
+      "asset_date": "2026-11-24",
+      "wan_return": -3.16
+    },
+    {
+      "date": "2026-11-25",
+      "nav": 1.028379,
+      "asset_size_wan": 10859.77,
+      "asset_date": "2026-11-25",
+      "wan_return": -5.01
+    },
+    {
+      "date": "2026-11-26",
+      "nav": 1.027585,
+      "asset_size_wan": 10519.81,
+      "asset_date": "2026-11-26",
+      "wan_return": -7.72
+    },
+    {
+      "date": "2026-11-27",
+      "nav": 1.026647,
+      "asset_size_wan": 10005.88,
+      "asset_date": "2026-11-27",
+      "wan_return": -9.13
+    },
+    {
+      "date": "2026-11-30",
+      "nav": 1.026438,
+      "asset_size_wan": 9812.93,
+      "asset_date": "2026-11-30",
+      "wan_return": -2.04
+    },
+    {
+      "date": "2026-12-01",
+      "nav": 1.026639,
+      "asset_size_wan": 9629.4,
+      "asset_date": "2026-12-01",
+      "wan_return": 1.96
+    },
+    {
+      "date": "2026-12-02",
+      "nav": 1.026979,
+      "asset_size_wan": 9353.6,
+      "asset_date": "2026-12-02",
+      "wan_return": 3.31
+    },
+    {
+      "date": "2026-12-03",
+      "nav": 1.027188,
+      "asset_size_wan": 9240.75,
+      "asset_date": "2026-12-03",
+      "wan_return": 2.04
+    },
+    {
+      "date": "2026-12-04",
+      "nav": 1.027386,
+      "asset_size_wan": 9180.4,
+      "asset_date": "2026-12-04",
+      "wan_return": 1.93
+    },
+    {
+      "date": "2026-12-07",
+      "nav": 1.027445,
+      "asset_size_wan": 9152.83,
+      "asset_date": "2026-12-07",
+      "wan_return": 0.57
+    },
+    {
+      "date": "2026-12-08",
+      "nav": 1.027928,
+      "asset_size_wan": 9081.41,
+      "asset_date": "2026-12-08",
+      "wan_return": 4.7
+    },
+    {
+      "date": "2026-12-09",
+      "nav": 1.028112,
+      "asset_size_wan": 9046.54,
+      "asset_date": "2026-12-09",
+      "wan_return": 1.79
+    },
+    {
+      "date": "2026-12-10",
+      "nav": 1.028066,
+      "asset_size_wan": 8994.2,
+      "asset_date": "2026-12-10",
+      "wan_return": -0.45
+    },
+    {
+      "date": "2026-12-11",
+      "nav": 1.028145,
+      "asset_size_wan": 8965.24,
+      "asset_date": "2026-12-11",
+      "wan_return": 0.77
+    },
+    {
+      "date": "2026-12-14",
+      "nav": 1.028222,
+      "asset_size_wan": 8959.72,
+      "asset_date": "2026-12-14",
+      "wan_return": 0.75
+    },
+    {
+      "date": "2026-12-15",
+      "nav": 1.0283,
+      "asset_size_wan": 8912.66,
+      "asset_date": "2026-12-15",
+      "wan_return": 0.76
+    },
+    {
+      "date": "2026-12-16",
+      "nav": 1.028299,
+      "asset_size_wan": 8880.95,
+      "asset_date": "2026-12-16",
+      "wan_return": -0.01
+    },
+    {
+      "date": "2026-12-17",
+      "nav": 1.027722,
+      "asset_size_wan": 8792.06,
+      "asset_date": "2026-12-17",
+      "wan_return": -5.61
+    },
+    {
+      "date": "2026-12-18",
+      "nav": 1.027051,
+      "asset_size_wan": 8757.22,
+      "asset_date": "2026-12-18",
+      "wan_return": -6.53
+    },
+    {
+      "date": "2026-12-21",
+      "nav": 1.02655,
+      "asset_size_wan": 8712.2,
+      "asset_date": "2026-12-21",
+      "wan_return": -4.88
+    },
+    {
+      "date": "2026-12-22",
+      "nav": 1.026335,
+      "asset_size_wan": 8571.08,
+      "asset_date": "2026-12-22",
+      "wan_return": -2.09
+    },
+    {
+      "date": "2026-12-23",
+      "nav": 1.026397,
+      "asset_size_wan": 8530.98,
+      "asset_date": "2026-12-23",
+      "wan_return": 0.6
+    },
+    {
+      "date": "2026-12-24",
+      "nav": 1.026573,
+      "asset_size_wan": 8460.4,
+      "asset_date": "2026-12-24",
+      "wan_return": 1.71
+    },
+    {
+      "date": "2026-12-25",
+      "nav": 1.026484,
+      "asset_size_wan": 8405.44,
+      "asset_date": "2026-12-25",
+      "wan_return": -0.87
+    },
+    {
+      "date": "2026-12-28",
+      "nav": 1.026361,
+      "asset_size_wan": 8337.6,
+      "asset_date": "2026-12-28",
+      "wan_return": -1.2
+    },
+    {
+      "date": "2026-12-29",
+      "nav": 1.026278,
+      "asset_size_wan": 8264.7,
+      "asset_date": "2026-12-29",
+      "wan_return": -0.81
+    }
+  ],
+  "YJ01261172A": [
+    {
+      "date": "2026-12-03",
+      "nav": 1.0,
+      "asset_size_wan": null,
+      "asset_date": null,
+      "wan_return": 0.0
+    },
+    {
+      "date": "2026-12-04",
+      "nav": 1.0,
+      "asset_size_wan": null,
+      "asset_date": null,
+      "wan_return": 0.0
+    },
+    {
+      "date": "2026-12-07",
+      "nav": 1.0,
+      "asset_size_wan": null,
+      "asset_date": null,
+      "wan_return": 0.0
+    },
+    {
+      "date": "2026-12-08",
+      "nav": 1.0,
+      "asset_size_wan": null,
+      "asset_date": null,
+      "wan_return": 0.0
+    },
+    {
+      "date": "2026-12-09",
+      "nav": 1.000247,
+      "asset_size_wan": 2988.5,
+      "asset_date": "2026-12-09",
+      "wan_return": 2.47
+    },
+    {
+      "date": "2026-12-10",
+      "nav": 1.000427,
+      "asset_size_wan": 3668.16,
+      "asset_date": "2026-12-10",
+      "wan_return": 1.8
+    },
+    {
+      "date": "2026-12-11",
+      "nav": 1.000976,
+      "asset_size_wan": 4793.08,
+      "asset_date": "2026-12-11",
+      "wan_return": 5.49
+    },
+    {
+      "date": "2026-12-14",
+      "nav": 1.001225,
+      "asset_size_wan": 6153.87,
+      "asset_date": "2026-12-14",
+      "wan_return": 2.49
+    },
+    {
+      "date": "2026-12-15",
+      "nav": 1.001491,
+      "asset_size_wan": 8667.64,
+      "asset_date": "2026-12-15",
+      "wan_return": 2.66
+    },
+    {
+      "date": "2026-12-16",
+      "nav": 1.001724,
+      "asset_size_wan": 13324.48,
+      "asset_date": "2026-12-16",
+      "wan_return": 2.33
+    },
+    {
+      "date": "2026-12-17",
+      "nav": 1.001765,
+      "asset_size_wan": 20420.27,
+      "asset_date": "2026-12-17",
+      "wan_return": 0.41
+    },
+    {
+      "date": "2026-12-18",
+      "nav": 1.001918,
+      "asset_size_wan": 28117.69,
+      "asset_date": "2026-12-18",
+      "wan_return": 1.53
+    },
+    {
+      "date": "2026-12-21",
+      "nav": 1.00209,
+      "asset_size_wan": 30938.72,
+      "asset_date": "2026-12-21",
+      "wan_return": 1.72
+    },
+    {
+      "date": "2026-12-22",
+      "nav": 1.002293,
+      "asset_size_wan": 33898.18,
+      "asset_date": "2026-12-22",
+      "wan_return": 2.03
+    },
+    {
+      "date": "2026-12-23",
+      "nav": 1.002452,
+      "asset_size_wan": 37112.58,
+      "asset_date": "2026-12-23",
+      "wan_return": 1.59
+    },
+    {
+      "date": "2026-12-24",
+      "nav": 1.00262,
+      "asset_size_wan": 39990.85,
+      "asset_date": "2026-12-24",
+      "wan_return": 1.68
+    },
+    {
+      "date": "2026-12-25",
+      "nav": 1.002727,
+      "asset_size_wan": 44006.89,
+      "asset_date": "2026-12-25",
+      "wan_return": 1.07
+    },
+    {
+      "date": "2026-12-28",
+      "nav": 1.002771,
+      "asset_size_wan": 46281.76,
+      "asset_date": "2026-12-28",
+      "wan_return": 0.44
+    },
+    {
+      "date": "2026-12-29",
+      "nav": 1.003071,
+      "asset_size_wan": 48661.62,
+      "asset_date": "2026-12-29",
+      "wan_return": 2.99
+    }
   ]
 }

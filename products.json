@@ -131,5 +131,61 @@
     "registration_code": "",
     "manager": "北银理财",
     "enabled": true
+  },
+  {
+    "name": "YJ0126044A",
+    "share_code": "YJ0126044A",
+    "registration_code": "",
+    "manager": "北银理财",
+    "enabled": true
+  },
+  {
+    "name": "YJ01260817A",
+    "share_code": "YJ01260817A",
+    "registration_code": "",
+    "manager": "北银理财",
+    "enabled": true
+  },
+  {
+    "name": "XFTLCY0336A",
+    "share_code": "XFTLCY0336A",
+    "registration_code": "",
+    "manager": "北银理财",
+    "enabled": true
+  },
+  {
+    "name": "XFTLCY0138B",
+    "share_code": "XFTLCY0138B",
+    "registration_code": "",
+    "manager": "北银理财",
+    "enabled": true
+  },
+  {
+    "name": "YJ01261016A",
+    "share_code": "YJ01261016A",
+    "registration_code": "",
+    "manager": "北银理财",
+    "enabled": true
+  },
+  {
+    "name": "YJ01260822A",
+    "share_code": "YJ01260822A",
+    "registration_code": "",
+    "manager": "北银理财",
+    "enabled": true
+  },
+  {
+    "name": "YJ01250361A",
+    "share_code": "YJ01250361A",
+    "registration_code": "",
+    "manager": "北银理财",
+    "enabled": true
+  },
+  {
+    "name": "YJ01261172A",
+    "share_code": "YJ01261172A",
+    "registration_code": "",
+    "manager": "北银理财",
+    "enabled": true
   }
 ]
